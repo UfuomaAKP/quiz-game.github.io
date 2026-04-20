@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ GAME</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- start screen code -->
+    <div class="container">
+      <div class="screen active" id="start-screen">
+        <h1>QUIZ TIME!</h1>
+        <p>Have fun with these questions.</p>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <!-- questions screen -->
+      <div class="screen" id="quiz-screen">
+        <div class="quiz header">
+          <h2 id="question-text">Question goes here</h2>
+          <div class="quiz-info">
+            <p>
+              Question <span id="current-question">1</span> of
+              <span id="total-questions"></span>
+            </p>
+
+            <p>Score: <span id="score">0</span></p>
+          </div>
+        </div>
+
+        <div id="answers-container" class="answers-container">
+          <!-- Answer buttons will be inserted here from JS code later -->
+        </div>
+
+        <!-- progress bar -->
+        <div class="progress-bar">
+          <div id="progress" class="progress"></div>
+        </div>
+
+        <!-- reset button -->
+        <button id="reset-btn">Reset Quiz</button>
+      </div>
+
+      <!-- result screen -->
+      <div id="result-screen" class="screen">
+        <h1>Your Result</h1>
+        <div class="reslt-info">
+          <p>
+            You scored <span id="final-score">0</span> out of
+            <span id="max-score">5</span>
+          </p>
+
+          <div id="result-message">Good Job!</div>
+        </div>
+
+        <button id="restart-btn">Restart Quiz</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
