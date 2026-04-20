@@ -212,5 +212,6 @@ function resetQuiz() {
   progressBar.style.width = "0%";
   answersContainer.innerHTML = "";
 
-  showQuestion();
+  startScreen.classList.remove("active");
+  quizScreen.classList.add("active");
 }
